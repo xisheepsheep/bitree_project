@@ -1,0 +1,6 @@
+﻿  Generate moc_predefs.h
+  CFormatPlainDOT.cpp
+g:\数据结构作业\可视化二叉树\06btree\common\commonmoduels\cformatplaindot.cpp(286): warning C4100: “lastError”: 未引用的形参
+g:\数据结构作业\可视化二叉树\06btree\common\commonmoduels\cformatplaindot.cpp(286): warning C4100: “g”: 未引用的形参
+g:\数据结构作业\可视化二叉树\06btree\common\commonmoduels\cformatplaindot.cpp(286): warning C4100: “fileName”: 未引用的形参
+  commonmoduels.vcxproj -> G:\数据结构作业\可视化二叉树\06btree\common\commonmoduels\..\..\lib.debug\commonmoduels.lib
